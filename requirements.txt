@@ -1,0 +1,22 @@
+# requirements.txt
+# KLASuperResNet — AI-Based Restoration of Degraded Images for Semiconductor Inspection
+#
+# Reconstructed from the imports in Training_Script.ipynb and Evaluation_Script.py
+# (Python 3.11.15, per the notebook's kernel metadata). Versions below are pinned to
+# recent releases known to be mutually compatible with this codebase.
+#
+# NOTE ON REPRODUCIBILITY: this file is a best-effort dependency list rebuilt from
+# the code, not a literal `pip freeze` capture of the original training machine.
+# If exact reproducibility of the training run itself matters, regenerate this file
+# by running `pip freeze > requirements.txt` inside the original training
+# environment and use that instead.
+
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0,<2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+opencv-python>=4.8.0
+scipy>=1.11.0
+lpips>=0.1.4
+Pillow>=10.0.0
